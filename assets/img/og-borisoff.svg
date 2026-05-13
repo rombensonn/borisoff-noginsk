@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Борисофф — автосервис BMW в Ногинске</title>
+  <desc id="desc">Графическая диагностическая карта автосервиса Борисофф.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111418"/>
+      <stop offset="1" stop-color="#20262d"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#d79a4b"/>
+      <stop offset="1" stop-color="#82a9c9"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0v44" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="80" y="74" width="1040" height="482" rx="8" fill="#15191f" stroke="#d79a4b" stroke-opacity=".36"/>
+  <text x="112" y="145" fill="#d79a4b" font-family="Arial, sans-serif" font-size="34" font-weight="700">Борисофф</text>
+  <text x="112" y="218" fill="#f7f1e8" font-family="Arial, sans-serif" font-size="58" font-weight="700">Автосервис BMW в Ногинске</text>
+  <text x="112" y="274" fill="#b8b1a6" font-family="Arial, sans-serif" font-size="28">Диагностика, ТО и ремонт без лишних работ</text>
+  <rect x="112" y="340" width="258" height="108" rx="8" fill="#20262d" stroke="#ffffff" stroke-opacity=".12"/>
+  <rect x="400" y="340" width="258" height="108" rx="8" fill="#20262d" stroke="#ffffff" stroke-opacity=".12"/>
+  <rect x="688" y="340" width="258" height="108" rx="8" fill="#20262d" stroke="#ffffff" stroke-opacity=".12"/>
+  <text x="142" y="386" fill="#82a9c9" font-family="Arial, sans-serif" font-size="22" font-weight="700">Симптом</text>
+  <text x="430" y="386" fill="#82a9c9" font-family="Arial, sans-serif" font-size="22" font-weight="700">Причина</text>
+  <text x="718" y="386" fill="#82a9c9" font-family="Arial, sans-serif" font-size="22" font-weight="700">Решение</text>
+  <text x="142" y="421" fill="#f7f1e8" font-family="Arial, sans-serif" font-size="20">ошибка · шум · вибрация</text>
+  <text x="430" y="421" fill="#f7f1e8" font-family="Arial, sans-serif" font-size="20">проверка узлов</text>
+  <text x="718" y="421" fill="#f7f1e8" font-family="Arial, sans-serif" font-size="20">согласованный ремонт</text>
+  <rect x="112" y="492" width="780" height="10" rx="5" fill="url(#copper)"/>
+  <text x="112" y="532" fill="#f0b35e" font-family="Arial, sans-serif" font-size="24" font-weight="700">+7 (916) 819-03-50 · Ногинск, Промплощадка № 1, 2</text>
+</svg>

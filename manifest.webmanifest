@@ -1,0 +1,11 @@
+{
+  "name": "Борисофф — автосервис BMW в Ногинске",
+  "short_name": "Борисофф",
+  "description": "Профильный автосервис BMW и немецких автомобилей в Ногинске.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111418",
+  "theme_color": "#111418",
+  "lang": "ru-RU",
+  "icons": []
+}
